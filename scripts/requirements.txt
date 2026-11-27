@@ -1,0 +1,4 @@
+openpyxl
+ezdxf
+matplotlib
+numpy
