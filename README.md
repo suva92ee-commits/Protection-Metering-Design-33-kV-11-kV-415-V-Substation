@@ -2,8 +2,6 @@
 
 A protection and metering design for a small substation, from the 33 kV incoming line down to the 415 V board. It has 4 single line diagrams (SLDs) and an Excel workbook with all the calculations behind them.
 
-> **Note:** This is an educational / portfolio project. The system data (fault level, transformer sizes, loads) are **assumed typical values**, not from a real site. Not for construction.
-
 ## What does this project do?
 
 When a fault (short circuit) happens, the right breaker must open **fast**, and **only the faulty part** should switch off. This is **protection**. The energy flowing through each point is also measured for billing. This is **metering**.
